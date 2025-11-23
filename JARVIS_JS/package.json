@@ -1,0 +1,33 @@
+{
+  "name": "jarvis-assistant",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Cross-platform assistant JARVIS with Telegram and Discord integration",
+  "main": "src/core/bot.js",
+  "scripts": {
+    "start": "node src/core/bot.js",
+    "stop": "node src/scripts/stop.js",
+    "maintenance": "node src/scripts/maintenance.js",
+    "audit": "node src/scripts/audit.js",
+    "audit-all": "node src/scripts/audit-all.js",
+    "status": "node src/scripts/status.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.8",
+    "axios": "^1.11.0",
+    "chalk": "^5.3.0",
+    "crypto-js": "^4.2.0",
+    "discord.js-self": "12.0.4",
+    "dotenv": "^16.6.1",
+    "grammy": "^1.37.0",
+    "ipaddr.js": "^2.2.0",
+    "uuid": "^11.1.0",
+    "winston": "^3.11.0",
+    "winston-daily-rotate-file": "^4.7.1"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "author": "JARVIS Team",
+  "license": "MIT"
+}
